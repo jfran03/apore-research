@@ -17,19 +17,12 @@ export function Footer() {
         </div>
 
         <div>
-          <p className="section-label text-muted">Team</p>
-          <ul className="mt-4 space-y-2 text-sm text-body">
-            <li>Aariyana Sayani</li>
-            <li>Bhavitha Keezhuridathil</li>
-            <li>Jerome Francisco</li>
-            <li>Nida Aamir</li>
-          </ul>
           <a
             href="https://www.linkedin.com/company/apore-ai"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Apore on LinkedIn"
-            className="mt-4 inline-flex rounded-[var(--radius-md)] p-1 text-ink transition hover:bg-hairline hover:text-accent"
+            className="inline-flex rounded-[var(--radius-md)] p-1 text-ink transition hover:bg-hairline hover:text-accent"
           >
             <svg
               xmlns="http://www.w3.org/2000/svg"
